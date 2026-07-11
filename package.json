@@ -1,0 +1,8 @@
+{
+  "name": "ujjain-smart-city",
+  "version": "1.0.0",
+  "description": "Official portal of Ujjain Smart City Limited",
+  "scripts": {
+    "dev": "npx http-server -p 8000"
+  }
+}
