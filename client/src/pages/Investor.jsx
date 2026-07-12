@@ -24,10 +24,10 @@ const Investor = () => {
       <section className="content-section">
         <div className="content-container">
           
-          <div className="section-title text-center">
-            <h2>Why Invest in Ujjain?</h2>
+          <div className="text-center">
+            <h2 className="section-title">Why Invest in Ujjain?</h2>
             <div className="title-underline mx-auto"></div>
-            <p className="max-w-3xl mx-auto mt-4 text-gray-600">
+            <p className="section-subtitle mt-4">
               Ujjain is one of the fastest-growing Tier-II cities in India. As a spiritual capital and a node on the Delhi-Mumbai Industrial Corridor (DMIC), the city offers unparalleled growth opportunities backed by robust smart infrastructure.
             </p>
           </div>
@@ -38,7 +38,7 @@ const Investor = () => {
               <p>Annual Tourist Footfall</p>
             </div>
             <div className="stat-item">
-              <h3>₹500Cr+</h3>
+              <h3><span style={{fontFamily: 'var(--font-body)'}}>₹</span>500Cr+</h3>
               <p>Ongoing Projects</p>
             </div>
             <div className="stat-item">
@@ -51,8 +51,8 @@ const Investor = () => {
             </div>
           </div>
 
-          <div className="section-title text-center" style={{ marginTop: '60px' }}>
-            <h2>Key Investment Sectors</h2>
+          <div className="text-center" style={{ marginTop: '60px' }}>
+            <h2 className="section-title">Key Investment Sectors</h2>
             <div className="title-underline mx-auto"></div>
           </div>
 

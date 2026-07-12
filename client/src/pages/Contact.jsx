@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { MapPin, Phone, Mail, Send } from 'lucide-react';
+import { MapPin, Phone, Mail, Send, Globe, Clock, Building } from 'lucide-react';
 
 const Contact = () => {
   return (
@@ -8,49 +8,87 @@ const Contact = () => {
       {/* Hero Section */}
       <section className="contact-hero" style={{ backgroundImage: "url('/images/contact_hero_bg.png')" }}>
         <div className="contact-hero-content">
-          <h1>Contact Us</h1>
+          <h1 className="text-white">Contact Us</h1>
           <div className="contact-breadcrumbs">
             <Link to="/" style={{ color: 'white' }}>Home</Link> &rsaquo; Contact Us
           </div>
         </div>
       </section>
 
-      {/* Contact Section */}
-      <section className="contact-sec">
+      {/* Info Section */}
+      <section className="contact-info-sec" style={{ padding: '80px 0', background: '#fdfbf7' }}>
+        <div className="container">
+          <div className="modern-contact-grid">
+            
+            <div className="modern-info-card">
+              <div className="modern-info-icon" style={{ background: '#e8f5e9', color: '#4CAF50' }}>
+                <MapPin size={28} />
+              </div>
+              <h3>Address</h3>
+              <p>Mela Karyalay, Behind Brahaspati Bhawan, Kothi Palace Ujjain, Madhya Pradesh, India 456010</p>
+            </div>
+
+            <div className="modern-info-card">
+              <div className="modern-info-icon" style={{ background: '#f5f5f5', color: '#9E9E9E' }}>
+                <Globe size={28} />
+              </div>
+              <h3>Website</h3>
+              <p>www.ujjainsmartcity.com<br />www.ujjainsmartcity.co.in</p>
+            </div>
+
+            <div className="modern-info-card">
+              <div className="modern-info-icon" style={{ background: '#eceff1', color: '#424242' }}>
+                <Mail size={28} />
+              </div>
+              <h3>Email Us</h3>
+              <p>ujjainsmartcity@mpurban.gov.in</p>
+            </div>
+
+            <div className="modern-info-card">
+              <div className="modern-info-icon" style={{ background: '#e1f5fe', color: '#03A9F4' }}>
+                <Clock size={28} />
+              </div>
+              <h3>Hours</h3>
+              <p>10:00am To 06:00pm</p>
+            </div>
+
+            <div className="modern-info-card">
+              <div className="modern-info-icon" style={{ background: '#e8f5e9', color: '#4CAF50' }}>
+                <Phone size={28} />
+              </div>
+              <h3>Phone</h3>
+              <p>07342525856</p>
+            </div>
+
+            <div className="modern-info-card">
+              <div className="modern-info-icon" style={{ background: '#f5f5f5', color: '#9E9E9E' }}>
+                <Building size={28} />
+              </div>
+              <h3>CIN</h3>
+              <p>U75100MP2016SGC041772</p>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      {/* Form & Map Section */}
+      <section className="contact-sec" style={{ padding: '60px 0' }}>
         <div className="container">
           <div className="contact-grid">
             
-            {/* Left: Info Cards */}
-            <div className="contact-info-cards">
-              <div className="contact-card">
-                <div className="contact-card-icon">
-                  <MapPin size={24} />
-                </div>
-                <div className="contact-card-content">
-                  <h3>Office Address</h3>
-                  <p>Ujjain Smart City Limited (USCL)<br />Mela Office, Kothi Road<br />Ujjain, Madhya Pradesh 456010</p>
-                </div>
-              </div>
-
-              <div className="contact-card">
-                <div className="contact-card-icon">
-                  <Phone size={24} />
-                </div>
-                <div className="contact-card-content">
-                  <h3>Phone Number</h3>
-                  <p>+91 734 2525825<br />+91 734 2525826</p>
-                </div>
-              </div>
-
-              <div className="contact-card">
-                <div className="contact-card-icon">
-                  <Mail size={24} />
-                </div>
-                <div className="contact-card-content">
-                  <h3>Email Address</h3>
-                  <p>info@ujjainsmartcity.com<br />support@ujjainsmartcity.com</p>
-                </div>
-              </div>
+            {/* Left: Map Section */}
+            <div style={{ borderRadius: '20px', overflow: 'hidden', boxShadow: '0 15px 40px rgba(0,0,0,0.06)' }}>
+              <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3667.6202450511417!2d75.78768781119777!3d23.184065679058784!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39637469de00ff23%3A0x7f82abdf7899d412!2sUjjain%20Smart%20City%20Limited!5e0!3m2!1sen!2sin!4v1707052955513!5m2!1sen!2sin" 
+                width="100%" 
+                height="100%" 
+                style={{ border: 0, display: 'block', minHeight: '400px' }} 
+                allowFullScreen="" 
+                loading="lazy" 
+                referrerPolicy="no-referrer-when-downgrade"
+                title="Ujjain Smart City Office Map"
+              ></iframe>
             </div>
 
             {/* Right: Contact Form */}
@@ -83,20 +121,6 @@ const Contact = () => {
               </form>
             </div>
 
-          </div>
-
-          {/* Map Section */}
-          <div style={{ borderRadius: '20px', overflow: 'hidden', boxShadow: '0 15px 40px rgba(0,0,0,0.06)' }}>
-            <iframe 
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3667.6202450511417!2d75.78768781119777!3d23.184065679058784!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39637469de00ff23%3A0x7f82abdf7899d412!2sUjjain%20Smart%20City%20Limited!5e0!3m2!1sen!2sin!4v1707052955513!5m2!1sen!2sin" 
-              width="100%" 
-              height="450" 
-              style={{ border: 0, display: 'block' }} 
-              allowFullScreen="" 
-              loading="lazy" 
-              referrerPolicy="no-referrer-when-downgrade"
-              title="Ujjain Smart City Office Map"
-            ></iframe>
           </div>
         </div>
       </section>

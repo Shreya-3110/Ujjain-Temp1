@@ -42,10 +42,10 @@ const Tourism = () => {
       {/* Attractions Grid */}
       <section className="content-section">
         <div className="content-container">
-          <div className="section-title text-center">
-            <h2>Top Attractions</h2>
+          <div className="text-center">
+            <h2 className="section-title">Top Attractions</h2>
             <div className="title-underline mx-auto"></div>
-            <p>Explore the spiritual and architectural wonders of our city.</p>
+            <p className="section-subtitle mt-4">Explore the spiritual and architectural wonders of our city.</p>
           </div>
 
           <div className="attraction-grid">

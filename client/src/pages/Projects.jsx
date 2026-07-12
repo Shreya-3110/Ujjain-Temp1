@@ -15,7 +15,12 @@ const Projects = () => {
     const fetchProjects = async () => {
       try {
         const response = await axios.get('http://localhost:5000/api/projects');
-        setProjects(response.data);
+        if (Array.isArray(response.data)) {
+          setProjects(response.data);
+        } else {
+          console.error('Expected array from API, got:', response.data);
+          setProjects([]);
+        }
       } catch (error) {
         console.error('Error fetching projects:', error);
       } finally {
@@ -27,7 +32,7 @@ const Projects = () => {
   }, []);
 
   let filteredProjects = projects;
-  if (categoryFilter) {
+  if (categoryFilter && Array.isArray(filteredProjects)) {
     filteredProjects = filteredProjects.filter(p => p.category === categoryFilter);
   }
   if (filter !== 'All') {
@@ -88,7 +93,7 @@ const Projects = () => {
               {filteredProjects.map((project) => (
                 <div key={project._id} className="project-card-new">
                   <div className="project-card-img">
-                    <img src={project.imageUrl.startsWith('/') ? project.imageUrl : `/${project.imageUrl}`} alt={project.title} />
+                    <img src={project.imageUrl ? (project.imageUrl.startsWith('/') ? project.imageUrl : `/${project.imageUrl}`) : '/images/mahakal_hero.png'} alt={project.title || 'Project'} />
                     <div className="project-category-badge">{project.category}</div>
                   </div>
                   
