@@ -1,6 +1,6 @@
 /* --- GENERIC PAGE HERO --- */
 .page-hero { position: relative; min-height: 400px; display: flex; align-items: center; justify-content: center; text-align: center; color: white; background-size: cover; background-position: center; padding-top: 100px; }
-.page-hero-overlay { position: absolute; inset: 0; background: linear-gradient(135deg, rgba(164,56,32,0.9) 0%, rgba(13,29,54,0.85) 100%); z-index: 1; }
+.page-hero-overlay { position: absolute; inset: 0; background: linear-gradient(135deg, rgba(164,56,32,0.5) 0%, rgba(13,29,54,0.75) 100%); z-index: 1; }
 .page-hero-content { position: relative; z-index: 2; max-width: 800px; padding: 0 30px; }
 .page-hero-content h1 { font-family: var(--font-heading); font-size: 3.5rem; font-weight: 700; margin-bottom: 15px; color: white; text-shadow: 0 4px 15px rgba(0,0,0,0.4); }
 .page-hero-content p { font-size: 1.2rem; opacity: 0.9; line-height: 1.6; color: white; text-shadow: 0 2px 10px rgba(0,0,0,0.4); }
@@ -12,7 +12,7 @@
 .btn-text-link:hover svg { transform: translateX(3px); }
 
 /* --- TENDERS PAGE --- */
-.bg-tenders { background-image: url('https://images.unsplash.com/photo-1541888086225-ee5a97576f7b?q=80&w=2000&auto=format&fit=crop'); }
+.bg-tenders { background-image: url('/images/projects_hero_bg.png'); }
 .tender-controls { display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; flex-wrap: wrap; gap: 20px; }
 .tender-tabs { display: flex; gap: 10px; }
 .tender-tab { background: #f5f5f5; border: none; padding: 10px 20px; border-radius: 8px; font-weight: 600; color: #666; cursor: pointer; transition: all 0.3s; }
