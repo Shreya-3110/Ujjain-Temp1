@@ -3,6 +3,8 @@
   "version": "1.0.0",
   "description": "Official portal of Ujjain Smart City Limited",
   "scripts": {
-    "dev": "npx http-server -p 8000"
+    "dev": "npm run dev --prefix client",
+    "build": "npm run build --prefix client",
+    "start": "npm run preview --prefix client"
   }
 }
